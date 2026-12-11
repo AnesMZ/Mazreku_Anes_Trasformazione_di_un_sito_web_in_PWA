@@ -1,10 +1,11 @@
+let statoRete = document.getElementById('stato-rete');
 function aggiornaStatoConnessione() {
     statoRete.textContent = navigator.onLine
         ? 'Connessione attiva (online)'
         : 'Modalita offline (risorse servite dalla cache)';
 }
 
-let statoRete = document.getElementById('stato-rete');
+
 btnAzione = document.getElementById('btn-azione');
 
 btnAzione.addEventListener('click', () => {
