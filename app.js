@@ -4,6 +4,7 @@ function aggiornaStatoConnessione() {
         : 'Modalita offline (risorse servite dalla cache)';
 }
 
+let statoRete = document.getElementById('stato-rete');
 btnAzione = document.getElementById('btn-azione');
 
 btnAzione.addEventListener('click', () => {
